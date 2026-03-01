@@ -66,3 +66,15 @@ backend/backend/
 backup.tar.gz
 backup_*.tar.gz
 *.tar.gz
+
+# Generated reports
+backend/reports/*.docx
+backend/reports/*.html
+backend/reports/*.csv
+backend/reports/charts/*.png
+
+# Uploads
+uploads/
+
+# Duplicates
+backend/backend/
